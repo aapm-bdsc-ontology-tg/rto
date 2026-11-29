@@ -88,6 +88,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/RBO_00015005>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0000023>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001025>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001026>))
+Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0000101>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0000024>))
 Declaration(AnnotationProperty(dcterms:description))
@@ -114,6 +115,13 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 ############################
 #   Data Properties
 ############################
+
+# Data Property: <http://purl.archive.org/purl/rto-draft/RTO_0001109> (has specified timestamp value)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001109> "has specified timestamp value"@en)
+SubDataPropertyOf(<http://purl.archive.org/purl/rto-draft/RTO_0001109> <http://purl.obolibrary.org/obo/OBI_0002135>)
+DataPropertyDomain(<http://purl.archive.org/purl/rto-draft/RTO_0001109> <http://purl.obolibrary.org/obo/IAO_0000582>)
+DataPropertyRange(<http://purl.archive.org/purl/rto-draft/RTO_0001109> xsd:dateTime)
 
 # Data Property: <http://purl.obolibrary.org/obo/OBI_0001937> (has specified numeric value)
 
