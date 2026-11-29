@@ -1,0 +1,160 @@
+Prefix(:=<http://purl.obolibrary.org/obo/rto/imports/oae_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<http://purl.obolibrary.org/obo/rto/imports/oae_import.owl>
+<http://purl.obolibrary.org/obo/rto/releases/2026-11-29/imports/oae_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/oae/releases/2026-04-15/oae.owl>)
+Annotation(owl:versionInfo "2026-11-29")
+
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000003>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000015>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000027>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000029>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000030>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000040>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0000001>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0000052>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0000761>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001014>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001206>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001207>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0002694>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OGMS_0000060>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OGMS_0000061>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000055>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000118>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000050> (part of)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000050> "a core relation that holds between a part and its whole"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/BFO_0000050> "part_of"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000050> "part of")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000050> "part of"@en)
+InverseObjectProperties(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/BFO_0000051>)
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>)
+
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000051> (has part)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000051> "a core relation that holds between a whole and its part"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/BFO_0000051> "has_part"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "has part")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "has part"@en)
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>)
+
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000055> (realizes)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000055> "realizes"@en)
+ObjectPropertyDomain(<http://purl.obolibrary.org/obo/BFO_0000055> <http://purl.obolibrary.org/obo/BFO_0000015>)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000003> (occurrent)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000003> "An entity that has temporal parts and that happens, unfolds or develops through time."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000003> "occurrent"@en)
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000015> (process)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000015> "An occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000015> "p is a process = Def. p is an occurrent that has temporal proper parts and for some time t, p s-depends_on some material entity at t. (axiom label in BFO2 Reference: [083-003])"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000015> "process"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000015> <http://purl.obolibrary.org/obo/BFO_0000003>)
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000027> (object aggregate)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000027> "object aggregate"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000027> <http://purl.obolibrary.org/obo/BFO_0000040>)
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000029> (site)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000029> "site"@en)
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000030> (object)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000030> "object"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000030> <http://purl.obolibrary.org/obo/BFO_0000040>)
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000040> (material entity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000040> "An independent continuant that is spatially extended whose identity is independent of that of other entities and can be maintained through time."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000040> "material entity"@en)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0000001> (adverse event)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0000001> "a pathological bodily process that occurs after a medical intervention. An adverse event is likely caused by the medical intervention; however, such a causal association is not required to be an adverse event.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0000001> "AE")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0000001> "adverse reaction")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0000001> "adverse event")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0000001> <http://purl.obolibrary.org/obo/OGMS_0000061>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0000052> (tumor AE)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0000052> "an adverse event that results in the outcome of a tumor.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0000052> "mass AE")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0000052> "nodule AE")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0000052> "tumour AE")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0000052> "tumor AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0000052> <http://purl.obolibrary.org/obo/OAE_0000001>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0000761> (brain edema AE)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0000761> "an edema AE that has an outcome of edema or swelling of the extravascular compartment from uptake of water in the gray and white matter")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0000761> "brain oedema AE")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0000761> "brain edema AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0000761> <http://purl.obolibrary.org/obo/OAE_0000001>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0001014> (hemorrhage intracranial AE)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0001014> "This is an AE which is bleeding within the skull.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0001014> "haemorrhage intracranial AE")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0001014> "hemorrhage intracranial AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0001014> <http://purl.obolibrary.org/obo/OAE_0000001>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0001206> (neoplasm progression AE)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0001206> "an tumor AE that has an outcome of growth of the neoplasm, an abnormal mass of tissue in the body")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0001206> "neoplasm progression AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0001206> <http://purl.obolibrary.org/obo/OAE_0000052>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0001207> (neoplasm recurrence AE)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0001207> "a tumor AE that has an outcome of microscopic cells of the original neoplasm escaping therapeutic intervention and later becoming clinically visible at the original site")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0001207> "neoplasm recurrence AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0001207> <http://purl.obolibrary.org/obo/OAE_0000052>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0002694> (central nervous system necrosis AE)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OAE_0002694> "a necrosis AE that has a necrotic process occurring in the brain and/or spinal cord.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0002694> "central nervous system necrosis AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0002694> <http://purl.obolibrary.org/obo/OAE_0000001>)
+
+# Class: <http://purl.obolibrary.org/obo/OGMS_0000060> (bodily process)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OGMS_0000060> "bodily process")
+SubClassOf(<http://purl.obolibrary.org/obo/OGMS_0000060> <http://purl.obolibrary.org/obo/BFO_0000015>)
+
+# Class: <http://purl.obolibrary.org/obo/OGMS_0000061> (pathological bodily process)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OGMS_0000061> "A bodily process that is clinically abnormal."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OGMS_0000061> "pathological bodily process")
+SubClassOf(<http://purl.obolibrary.org/obo/OGMS_0000061> <http://purl.obolibrary.org/obo/OGMS_0000060>)
+
+
+)

@@ -16,6 +16,7 @@ Import(<http://purl.obolibrary.org/obo/rto/imports/doid_import.owl>)
 Import(<http://purl.obolibrary.org/obo/rto/imports/gsso_import.owl>)
 Import(<http://purl.obolibrary.org/obo/rto/imports/iao_import.owl>)
 Import(<http://purl.obolibrary.org/obo/rto/imports/ncit_import.owl>)
+Import(<http://purl.obolibrary.org/obo/rto/imports/oae_import.owl>)
 Import(<http://purl.obolibrary.org/obo/rto/imports/obi_import.owl>)
 Import(<http://purl.obolibrary.org/obo/rto/imports/ogms_import.owl>)
 Import(<http://purl.obolibrary.org/obo/rto/imports/omrse_import.owl>)
@@ -87,6 +88,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/RBO_00015005>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0000023>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001025>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001026>))
+Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0000101>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0000024>))
 Declaration(AnnotationProperty(dcterms:description))
@@ -113,6 +115,13 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 ############################
 #   Data Properties
 ############################
+
+# Data Property: <http://purl.archive.org/purl/rto-draft/RTO_0001109> (has specified timestamp value)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001109> "has specified timestamp value"@en)
+SubDataPropertyOf(<http://purl.archive.org/purl/rto-draft/RTO_0001109> <http://purl.obolibrary.org/obo/OBI_0002135>)
+DataPropertyDomain(<http://purl.archive.org/purl/rto-draft/RTO_0001109> <http://purl.obolibrary.org/obo/IAO_0000582>)
+DataPropertyRange(<http://purl.archive.org/purl/rto-draft/RTO_0001109> xsd:dateTime)
 
 # Data Property: <http://purl.obolibrary.org/obo/OBI_0001937> (has specified numeric value)
 
@@ -486,17 +495,17 @@ SubClassOf(<http://purl.obolibrary.org/obo/IAO_0000582> ObjectSomeValuesFrom(<ht
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C15608> <http://purl.obolibrary.org/obo/COB_0000035>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C157740> (cancer surgery)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C157740> (Cancer Surgery)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C157740> "cancer surgery"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C157740> <http://purl.obolibrary.org/obo/NCIT_C16212>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C16212> (cancer therapeutic procedure)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C16212> (Cancer Therapeutic Procedure)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C16212> "cancer therapeutic procedure"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C16212> <http://purl.obolibrary.org/obo/OGMS_0000112>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C163758> (targeted therapy agent)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C163758> (Targeted Therapy Agent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C163758> "targeted therapy agent"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C163758> <http://purl.obolibrary.org/obo/NCIT_C1908>)
@@ -506,13 +515,13 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C163758> ObjectSomeValuesFrom(<h
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C177561> <http://purl.obolibrary.org/obo/IAO_0000104>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C186664> (cytotoxic chemotherapy agent)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C186664> (Cytotoxic Chemotherapeutic Agent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C186664> "cytotoxic chemotherapy agent"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C186664> <http://purl.obolibrary.org/obo/NCIT_C1908>)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C186664> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000056> <http://purl.obolibrary.org/obo/OGMS_0000113>))
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C1908> (drug, food, chemical or biomedical material)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C1908> (Drug, Food, Chemical or Biomedical Material)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C1908> "drug, food, chemical or biomedical material"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C1908> <http://purl.obolibrary.org/obo/BFO_0000040>)
@@ -521,13 +530,13 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C1908> <http://purl.obolibrary.o
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C28108> <http://purl.obolibrary.org/obo/OBI_0001930>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C308> (immunotherapeutic agent)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C308> (Immunotherapeutic Agent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C308> "immunotherapeutic agent"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C308> <http://purl.obolibrary.org/obo/NCIT_C1908>)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C308> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000056> <http://purl.obolibrary.org/obo/OGMS_0000114>))
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C35472> (anti-inflammatory)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C35472> (Anemia due to Enzyme Disorder)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C35472> "anti-inflammatory"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C35472> <http://purl.obolibrary.org/obo/NCIT_C1908>)
@@ -536,7 +545,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C35472> <http://purl.obolibrary.
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C48698> <http://purl.obolibrary.org/obo/OBI_0001930>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C93352> (targeted therapeutic procedure)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C93352> (Targeted Therapy)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C93352> "targeted therapeutic procedure"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C93352> <http://purl.obolibrary.org/obo/NCIT_C16212>)
