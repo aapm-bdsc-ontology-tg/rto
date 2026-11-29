@@ -1,0 +1,11 @@
+OAE:0001206	# neoplasm progression
+OAE:0001207	# neoplasm recurrence
+OAE:0000052	# tumor adverse event
+OAE:0000761	# brain edema
+OAE:0001014	# intracranial hemorrhage
+OAE:0002694	# central nervous system necrosis
+OAE:0000001	# adverse event
+OGMS:0000061	# pathological bodily process
+OGMS:0000060	# bodily process
+BFO:0000015	# process
+BFO:0000003	# occurrent
