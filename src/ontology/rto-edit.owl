@@ -89,8 +89,8 @@ Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0000023>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001025>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001026>))
 Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
-Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0000101>))
-Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0000024>))
+Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001112>))
+Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001113>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -595,15 +595,16 @@ SubClassOf(<http://purl.obolibrary.org/obo/RTO_0001026> ObjectSomeValuesFrom(<ht
 #   Named Individuals
 ############################
 
-# Individual: <http://purl.archive.org/purl/rto-draft/RTO_0000101> (Amersham 6702)
+# Individual: <http://purl.archive.org/purl/rto-draft/RTO_0001112> (P1)
 
-AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0000101> "Amersham 6702"@en)
-ClassAssertion(<http://purl.archive.org/purl/rto-draft/RTO_0000013> <http://purl.archive.org/purl/rto-draft/RTO_0000101>)
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001112> "P1"@en)
+ClassAssertion(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.archive.org/purl/rto-draft/RTO_0001112>)
 
-# Individual: <http://purl.obolibrary.org/obo/RTO_0000024> (test plan specification)
+# Individual: <http://purl.archive.org/purl/rto-draft/RTO_0001113> (P2)
 
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0000024> "test plan specification"@en)
-ClassAssertion(<http://purl.archive.org/purl/rto-draft/RTO_0000038> <http://purl.obolibrary.org/obo/RTO_0000024>)
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001113> "P2"@en)
+ClassAssertion(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.archive.org/purl/rto-draft/RTO_0001113>)
 
 
+DifferentIndividuals(<http://purl.archive.org/purl/rto-draft/RTO_0001112> <http://purl.archive.org/purl/rto-draft/RTO_0001113>)
 )
