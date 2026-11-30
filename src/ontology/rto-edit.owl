@@ -91,6 +91,8 @@ Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001026>))
 Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001112>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001113>))
+Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001114>))
+Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001115>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -599,12 +601,25 @@ SubClassOf(<http://purl.obolibrary.org/obo/RTO_0001026> ObjectSomeValuesFrom(<ht
 
 AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001112> "P1"@en)
 ClassAssertion(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.archive.org/purl/rto-draft/RTO_0001112>)
+ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/RO_0000091> <http://purl.archive.org/purl/rto-draft/RTO_0001112> <http://purl.obolibrary.org/obo/RTO_0001114>)
 
 # Individual: <http://purl.archive.org/purl/rto-draft/RTO_0001113> (P2)
 
 AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001113> "P2"@en)
 ClassAssertion(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.archive.org/purl/rto-draft/RTO_0001113>)
+ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/RO_0000091> <http://purl.archive.org/purl/rto-draft/RTO_0001113> <http://purl.obolibrary.org/obo/RTO_0001115>)
+
+# Individual: <http://purl.obolibrary.org/obo/RTO_0001114> (P1_primary)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001114> "P1_primary"@en)
+ClassAssertion(<http://purl.obolibrary.org/obo/DOID_2526> <http://purl.obolibrary.org/obo/RTO_0001114>)
+
+# Individual: <http://purl.obolibrary.org/obo/RTO_0001115> (P2_primary)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001115> "P2_primary"@en)
+ClassAssertion(<http://purl.obolibrary.org/obo/DOID_3908> <http://purl.obolibrary.org/obo/RTO_0001115>)
 
 
 DifferentIndividuals(<http://purl.archive.org/purl/rto-draft/RTO_0001112> <http://purl.archive.org/purl/rto-draft/RTO_0001113>)
+DifferentIndividuals(<http://purl.obolibrary.org/obo/RTO_0001114> <http://purl.obolibrary.org/obo/RTO_0001115>)
 )
