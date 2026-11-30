@@ -93,6 +93,7 @@ Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001112>
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001113>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001114>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001115>))
+Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001116>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -618,6 +619,10 @@ ClassAssertion(<http://purl.obolibrary.org/obo/DOID_2526> <http://purl.obolibrar
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001115> "P2_primary"@en)
 ClassAssertion(<http://purl.obolibrary.org/obo/DOID_3908> <http://purl.obolibrary.org/obo/RTO_0001115>)
+
+# Individual: <http://purl.obolibrary.org/obo/RTO_0001116> (P1_met1)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001116> "P1_met1"@en)
 
 
 DifferentIndividuals(<http://purl.archive.org/purl/rto-draft/RTO_0001112> <http://purl.archive.org/purl/rto-draft/RTO_0001113>)
