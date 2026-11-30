@@ -7,9 +7,9 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/rto/imports/oae_import.owl>
-<http://purl.obolibrary.org/obo/rto/releases/2026-11-29/imports/oae_import.owl>
+<http://purl.obolibrary.org/obo/rto/releases/2026-11-30/imports/oae_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/oae/releases/2026-04-15/oae.owl>)
-Annotation(owl:versionInfo "2026-11-29")
+Annotation(owl:versionInfo "2026-11-30")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000003>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000015>))
@@ -21,6 +21,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0000001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0000052>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0000761>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001014>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001176>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001206>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0001207>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OAE_0002694>))
@@ -126,6 +127,11 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/OAE_0001014> "haemorrhage intracranial AE")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0001014> "hemorrhage intracranial AE")
 SubClassOf(<http://purl.obolibrary.org/obo/OAE_0001014> <http://purl.obolibrary.org/obo/OAE_0000001>)
+
+# Class: <http://purl.obolibrary.org/obo/OAE_0001176> (metastasis to central nervous system AE)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OAE_0001176> "metastasis to central nervous system AE")
+SubClassOf(<http://purl.obolibrary.org/obo/OAE_0001176> <http://purl.obolibrary.org/obo/OAE_0000052>)
 
 # Class: <http://purl.obolibrary.org/obo/OAE_0001206> (neoplasm progression AE)
 
