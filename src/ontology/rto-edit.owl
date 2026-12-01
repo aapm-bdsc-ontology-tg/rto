@@ -76,6 +76,9 @@ Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001025>))
 Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001026>))
 Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001027>))
 Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001028>))
+Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001118>))
+Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001119>))
+Declaration(Class(<http://purl.archive.org/purl/rto-draft/RTO_0001120>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C157740>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C16212>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C163758>))
@@ -88,6 +91,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/RBO_00015005>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0000023>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001025>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001026>))
+Declaration(ObjectProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001117>))
 Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001112>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001113>))
@@ -113,6 +117,21 @@ AnnotationAssertion(rdfs:label dcterms:license "license")
 
 AnnotationAssertion(rdfs:label dcterms:title "title")
 
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://purl.archive.org/purl/rto-draft/RTO_0001117> (stems from)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001117> "stems from"@en)
+ObjectPropertyDomain(<http://purl.archive.org/purl/rto-draft/RTO_0001117> <http://purl.obolibrary.org/obo/OAE_0001176>)
+ObjectPropertyRange(<http://purl.archive.org/purl/rto-draft/RTO_0001117> <http://purl.obolibrary.org/obo/DOID_162>)
+
+# Object Property: <http://purl.obolibrary.org/obo/IAO_0000581> (has time stamp)
+
+ObjectPropertyDomain(<http://purl.obolibrary.org/obo/IAO_0000581> <http://purl.obolibrary.org/obo/BFO_0000015>)
+ObjectPropertyRange(<http://purl.obolibrary.org/obo/IAO_0000581> <http://purl.obolibrary.org/obo/IAO_0000582>)
 
 
 ############################
@@ -473,6 +492,21 @@ AnnotationAssertion(rdfs:comment <http://purl.archive.org/purl/rto-draft/RTO_000
 AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001028> "portal imaging"@en)
 SubClassOf(<http://purl.archive.org/purl/rto-draft/RTO_0001028> <http://purl.archive.org/purl/rto-draft/RTO_0001026>)
 
+# Class: <http://purl.archive.org/purl/rto-draft/RTO_0001118> (metastatic lesion)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001118> "metastatic lesion"@en)
+SubClassOf(<http://purl.archive.org/purl/rto-draft/RTO_0001118> <http://purl.obolibrary.org/obo/GSSO_005255>)
+
+# Class: <http://purl.archive.org/purl/rto-draft/RTO_0001119> (nodal metastases)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001119> "nodal metastases"@en)
+SubClassOf(<http://purl.archive.org/purl/rto-draft/RTO_0001119> <http://purl.archive.org/purl/rto-draft/RTO_0001118>)
+
+# Class: <http://purl.archive.org/purl/rto-draft/RTO_0001120> (distant  metastasis)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001120> "distant  metastasis"@en)
+SubClassOf(<http://purl.archive.org/purl/rto-draft/RTO_0001120> <http://purl.archive.org/purl/rto-draft/RTO_0001118>)
+
 # Class: <http://purl.obolibrary.org/obo/COB_0000026> (processed material entity)
 
 EquivalentClasses(<http://purl.obolibrary.org/obo/COB_0000026> <http://purl.obolibrary.org/obo/OBI_0000047>)
@@ -614,6 +648,7 @@ ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/RO_0000091> <http://purl
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001114> "P1_primary"@en)
 ClassAssertion(<http://purl.obolibrary.org/obo/DOID_2526> <http://purl.obolibrary.org/obo/RTO_0001114>)
+DataPropertyAssertion(<http://purl.archive.org/purl/rto-draft/RTO_0001109> <http://purl.obolibrary.org/obo/RTO_0001114> "2024-01-30T12:00:00"^^xsd:dateTime)
 
 # Individual: <http://purl.obolibrary.org/obo/RTO_0001115> (P2_primary)
 
