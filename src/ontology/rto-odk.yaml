@@ -90,9 +90,3 @@ import_group:
       is_large: TRUE
       base_iris:
         - http://purl.obolibrary.org/obo/GSSO_
-    - id: oae
-      module_type: filter
-      base_iris:
-        - http://purl.obolibrary.org/obo/BFO_
-        - http://purl.obolibrary.org/obo/OGMS_
-        - http://purl.obolibrary.org/obo/OAE_

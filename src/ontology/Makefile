@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                b63731bde0e388377dfb48f47d03c168a5b10c1e0af20709589f4de128dbaf82
+CONFIG_HASH=                1455b0c96da7dd26440e6b288db11746d7d927b8d1747b9dca94e14b98d3ac55
 
 
 # ----------------------------------------
@@ -187,7 +187,7 @@ all_main: $(MAIN_FILES)
 # ----------------------------------------
 
 
-IMPORTS =  rbo ro iao bfo ogms omrse obi doid pato cob chebi ncit uberon stato gsso oae
+IMPORTS =  rbo ro iao bfo ogms omrse obi doid pato cob chebi ncit uberon stato gsso
 
 IMPORT_ROOTS = $(patsubst %, $(IMPORTDIR)/%_import, $(IMPORTS))
 IMPORT_OWL_FILES = $(foreach n,$(IMPORT_ROOTS), $(n).owl)
@@ -710,27 +710,6 @@ $(IMPORTDIR)/gsso_import.owl: $(MIRRORDIR)/gsso.owl $(IMPORTDIR)/gsso_terms.txt 
 		 $(ANNOTATE_CONVERT_FILE)
 endif # IMP_LARGE=true
 
-## Module for ontology: oae (filter)
-$(IMPORTDIR)/oae_import.owl: $(MIRRORDIR)/oae.owl $(IMPORTDIR)/oae_terms.txt $(IMPORTSEED) | all_robot_plugins
-	$(ROBOT) annotate --input $< --remove-annotations \
-		 odk:normalize --add-source true \
-		 extract --term-file $(IMPORTDIR)/oae_terms.txt $(T_IMPORTSEED) \
-		         --copy-ontology-annotations true --force true --method BOT \
-		 remove --axioms external --preserve-structure false --trim false \
-		        --base-iri http://purl.obolibrary.org/obo/BFO_ \
-		        --base-iri http://purl.obolibrary.org/obo/OGMS_ \
-		        --base-iri http://purl.obolibrary.org/obo/OAE_ \
-		 remove $(foreach p, $(ANNOTATION_PROPERTIES), --term $(p)) \
-		        --term rdfs:label \
-		        --term IAO:0000115 \
-		        --term OMO:0002000 \
-		        --term-file $(IMPORTDIR)/oae_terms.txt $(T_IMPORTSEED) \
-		        --select complement \
-		 odk:normalize --base-iri http://purl.obolibrary.org/obo \
-		               --subset-decls true --synonym-decls true \
-		 repair --merge-axiom-annotations true \
-		 $(ANNOTATE_CONVERT_FILE)
-
 endif # IMP=true
 
 .PHONY: refresh-imports
@@ -890,14 +869,6 @@ mirror-gsso: | $(TMPDIR)
 	curl -L $(OBOBASE)/gsso.owl --create-dirs -o $(TMPDIR)/gsso-download.owl --retry 4 --max-time 10000 && \
 	$(ROBOT) convert -i $(TMPDIR)/gsso-download.owl -o $(TMPDIR)/$@.owl
 endif
-
-
-## ONTOLOGY: oae
-.PHONY: mirror-oae
-.PRECIOUS: $(MIRRORDIR)/oae.owl
-mirror-oae: | $(TMPDIR)
-	curl -L $(OBOBASE)/oae.owl --create-dirs -o $(TMPDIR)/oae-download.owl --retry 4 --max-time 10000 && \
-	$(ROBOT) convert -i $(TMPDIR)/oae-download.owl -o $(TMPDIR)/$@.owl
 
 
 $(MIRRORDIR)/%.owl: mirror-% | $(MIRRORDIR)
