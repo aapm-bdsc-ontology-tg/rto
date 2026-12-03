@@ -88,8 +88,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0000023>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001025>))
 Declaration(Class(<http://purl.obolibrary.org/obo/RTO_0001026>))
 Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
-Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0000101>))
-Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0000024>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -494,17 +492,17 @@ SubClassOf(<http://purl.obolibrary.org/obo/IAO_0000582> ObjectSomeValuesFrom(<ht
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C15608> <http://purl.obolibrary.org/obo/COB_0000035>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C157740> (Cancer Surgery)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C157740> (cancer surgery)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C157740> "cancer surgery"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C157740> <http://purl.obolibrary.org/obo/NCIT_C16212>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C16212> (Cancer Therapeutic Procedure)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C16212> (cancer therapeutic procedure)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C16212> "cancer therapeutic procedure"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C16212> <http://purl.obolibrary.org/obo/OGMS_0000112>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C163758> (Targeted Therapy Agent)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C163758> (targeted therapy agent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C163758> "targeted therapy agent"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C163758> <http://purl.obolibrary.org/obo/NCIT_C1908>)
@@ -514,13 +512,13 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C163758> ObjectSomeValuesFrom(<h
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C177561> <http://purl.obolibrary.org/obo/IAO_0000104>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C186664> (Cytotoxic Chemotherapeutic Agent)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C186664> (cytotoxic chemotherapy agent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C186664> "cytotoxic chemotherapy agent"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C186664> <http://purl.obolibrary.org/obo/NCIT_C1908>)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C186664> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000056> <http://purl.obolibrary.org/obo/OGMS_0000113>))
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C1908> (Drug, Food, Chemical or Biomedical Material)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C1908> (drug, food, chemical or biomedical material)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C1908> "drug, food, chemical or biomedical material"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C1908> <http://purl.obolibrary.org/obo/BFO_0000040>)
@@ -529,13 +527,13 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C1908> <http://purl.obolibrary.o
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C28108> <http://purl.obolibrary.org/obo/OBI_0001930>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C308> (Immunotherapeutic Agent)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C308> (immunotherapeutic agent)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C308> "immunotherapeutic agent"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C308> <http://purl.obolibrary.org/obo/NCIT_C1908>)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C308> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000056> <http://purl.obolibrary.org/obo/OGMS_0000114>))
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C35472> (Anemia due to Enzyme Disorder)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C35472> (anti-inflammatory)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C35472> "anti-inflammatory"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C35472> <http://purl.obolibrary.org/obo/NCIT_C1908>)
@@ -544,7 +542,7 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C35472> <http://purl.obolibrary.
 
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C48698> <http://purl.obolibrary.org/obo/OBI_0001930>)
 
-# Class: <http://purl.obolibrary.org/obo/NCIT_C93352> (Targeted Therapy)
+# Class: <http://purl.obolibrary.org/obo/NCIT_C93352> (targeted therapeutic procedure)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C93352> "targeted therapeutic procedure"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C93352> <http://purl.obolibrary.org/obo/NCIT_C16212>)
@@ -588,21 +586,6 @@ AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/RTO_0001026> "T
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001026> "medical imaging"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/RTO_0001026> <http://purl.obolibrary.org/obo/OGMS_0000096>)
 SubClassOf(<http://purl.obolibrary.org/obo/RTO_0001026> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000057> <http://purl.obolibrary.org/obo/OBI_0000398>))
-
-
-############################
-#   Named Individuals
-############################
-
-# Individual: <http://purl.archive.org/purl/rto-draft/RTO_0000101> (Amersham 6702)
-
-AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0000101> "Amersham 6702"@en)
-ClassAssertion(<http://purl.archive.org/purl/rto-draft/RTO_0000013> <http://purl.archive.org/purl/rto-draft/RTO_0000101>)
-
-# Individual: <http://purl.obolibrary.org/obo/RTO_0000024> (test plan specification)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0000024> "test plan specification"@en)
-ClassAssertion(<http://purl.archive.org/purl/rto-draft/RTO_0000038> <http://purl.obolibrary.org/obo/RTO_0000024>)
 
 
 )
