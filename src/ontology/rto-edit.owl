@@ -95,6 +95,8 @@ Declaration(ObjectProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001117>)
 Declaration(DataProperty(<http://purl.archive.org/purl/rto-draft/RTO_0001109>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001112>))
 Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001113>))
+Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001121>))
+Declaration(NamedIndividual(<http://purl.archive.org/purl/rto-draft/RTO_0001122>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001114>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001115>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/RTO_0001116>))
@@ -644,11 +646,21 @@ AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_00011
 ClassAssertion(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.archive.org/purl/rto-draft/RTO_0001113>)
 ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/RO_0000091> <http://purl.archive.org/purl/rto-draft/RTO_0001113> <http://purl.obolibrary.org/obo/RTO_0001115>)
 
+# Individual: <http://purl.archive.org/purl/rto-draft/RTO_0001121> (P1_surgery)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001121> "P1_surgery"@en)
+ClassAssertion(<http://purl.obolibrary.org/obo/NCIT_C157740> <http://purl.archive.org/purl/rto-draft/RTO_0001121>)
+ObjectPropertyAssertion(<http://purl.obolibrary.org/obo/RO_0000057> <http://purl.archive.org/purl/rto-draft/RTO_0001121> <http://purl.archive.org/purl/rto-draft/RTO_0001112>)
+
+# Individual: <http://purl.archive.org/purl/rto-draft/RTO_0001122> (P1_diagnosis_date)
+
+AnnotationAssertion(rdfs:label <http://purl.archive.org/purl/rto-draft/RTO_0001122> "P1_diagnosis_date"@en)
+ClassAssertion(<http://purl.obolibrary.org/obo/OBI_0000070> <http://purl.archive.org/purl/rto-draft/RTO_0001122>)
+
 # Individual: <http://purl.obolibrary.org/obo/RTO_0001114> (P1_primary)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RTO_0001114> "P1_primary"@en)
 ClassAssertion(<http://purl.obolibrary.org/obo/DOID_2526> <http://purl.obolibrary.org/obo/RTO_0001114>)
-DataPropertyAssertion(<http://purl.archive.org/purl/rto-draft/RTO_0001109> <http://purl.obolibrary.org/obo/RTO_0001114> "2024-01-30T12:00:00"^^xsd:dateTime)
 
 # Individual: <http://purl.obolibrary.org/obo/RTO_0001115> (P2_primary)
 
