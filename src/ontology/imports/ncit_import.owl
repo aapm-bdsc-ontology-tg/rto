@@ -7,14 +7,13 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/rto/imports/ncit_import.owl>
-<http://purl.obolibrary.org/obo/rto/releases/2026-11-15/imports/ncit_import.owl>
+<http://purl.obolibrary.org/obo/rto/releases/2026-12-02/imports/ncit_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/ncit/releases/2026-03-19/ncit.owl>)
-Annotation(owl:versionInfo "2026-11-15")
+Annotation(owl:versionInfo "2026-12-02")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C106299>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C125755>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C132010>))
-Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C136425>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C136485>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C137676>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C139980>))
@@ -91,8 +90,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C28108>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C28285>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C308>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C35472>))
-Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C36327>))
-Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C40430>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C48698>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C48699>))
 Declaration(Class(<http://purl.obolibrary.org/obo/NCIT_C48700>))
@@ -218,11 +215,6 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C125755> <http://purl.obolibrary
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C132010> "T5 TNM Finding")
 SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C132010> <http://purl.obolibrary.org/obo/NCIT_C48885>)
-
-# Class: <http://purl.obolibrary.org/obo/NCIT_C136425> (RAF Family Gene Mutation)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C136425> "RAF Family Gene Mutation")
-SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C136425> <http://purl.obolibrary.org/obo/NCIT_C36327>)
 
 # Class: <http://purl.obolibrary.org/obo/NCIT_C136485> (Stage IA3)
 
@@ -596,16 +588,6 @@ SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C308> <http://purl.obolibrary.or
 # Class: <http://purl.obolibrary.org/obo/NCIT_C35472> (Anemia due to Enzyme Disorder)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C35472> "Anemia due to Enzyme Disorder")
-
-# Class: <http://purl.obolibrary.org/obo/NCIT_C36327> (Gene Abnormality)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C36327> "Gene Abnormality")
-SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C36327> <http://purl.obolibrary.org/obo/BFO_0000016>)
-
-# Class: <http://purl.obolibrary.org/obo/NCIT_C40430> (BRAF Gene Mutation)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCIT_C40430> "BRAF Gene Mutation")
-SubClassOf(<http://purl.obolibrary.org/obo/NCIT_C40430> <http://purl.obolibrary.org/obo/NCIT_C136425>)
 
 # Class: <http://purl.obolibrary.org/obo/NCIT_C48698> (Cancer TNM Finding Category)
 
